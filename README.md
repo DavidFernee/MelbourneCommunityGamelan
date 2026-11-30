@@ -6,7 +6,7 @@ A mobile-first digital home for the Melbourne Community Gamelan, bringing togeth
 
 [**Explore the community preview →**](https://davidfernee.github.io/MelbourneCommunityGamelan/)
 
-> **Project status:** Unofficial community preview (v0.2). This is a prototype for discussion and feedback, not an official ensemble scheduling system. Example rehearsals are fictional.
+> **Project status:** Unofficial community preview (v0.3). This is a prototype for discussion and feedback, not an official ensemble scheduling system. Example rehearsals are fictional.
 
 ## Features
 
@@ -18,9 +18,9 @@ A mobile-first digital home for the Melbourne Community Gamelan, bringing togeth
 | Instrument atlas | Explore schematic illustrations and descriptions of gamelan instruments. |
 | Knowledge centre | Learn about sléndro, pélog, kepatihan notation, pathet, irama, balungan and vocal traditions. |
 | Heritage | An introduction to gamelan traditions, with space for the ensemble's verified history and archival material. |
-| Feedback | Write and copy suggestions to share with the community. |
+| Feedback | Write suggestions and share through the device sharing sheet or clipboard. |
 
-The interface uses a forest-green, antique-gold and ivory palette, with responsive layouts for phones, tablets and desktop browsers.
+The interface uses a forest-green, antique-gold and ivory palette, with responsive layouts for phones, tablets and desktop browsers. On supported browsers, the preview can be installed to the home screen and reopened offline after its first successful load.
 
 ## Getting started
 
@@ -35,7 +35,7 @@ Try adding a sample rehearsal, exporting it to your calendar, browsing the instr
 - Calendar export is a one-off event file, not a live subscription. Demo events should not be mistaken for real rehearsals.
 - There is no shared database, authentication, central file storage or server-side feedback submission yet.
 - Instrument illustrations are schematic, not photographs of the Melbourne ensemble's instruments. Educational material requires practitioner review.
-- Full cross-browser, accessibility and deployment testing remains outstanding.
+- The offline shell includes the page, icon and manifest; user-created data and music files are not included in the cache. Browser/device compatibility, accessibility and deployment testing remain outstanding.
 
 ## Development
 
@@ -49,7 +49,7 @@ python3 -m http.server 8000
 
 Open http://localhost:8000 in your browser. Serve through HTTP rather than opening a local file directly for more consistent browser storage behaviour.
 
-The intended public hosting configuration is GitHub Pages, deploying the root of the `main` branch. The entry point is `index.html`. Installability and offline service-worker support are planned and should not be assumed to work in this preview.
+The intended public hosting configuration is GitHub Pages, deploying the root of the `main` branch. The entry point is `index.html`. The repository includes a web app manifest and a service worker for the static app shell. Service workers require HTTPS (GitHub Pages provides this) or localhost. Offline use begins after the first successful visit; browser storage can still be cleared by the device or browser.
 
 ## Roadmap
 
@@ -63,8 +63,18 @@ The intended public hosting configuration is GitHub Pages, deploying the root of
 - [ ] Shared rehearsal calendar, subscriptions and notifications
 - [ ] Repertoire catalogue with notation, lyrics, recordings and attribution
 - [ ] Verified ensemble history and oral-history archive
-- [ ] Installable progressive web app and offline access
+- [x] Installable progressive web app shell and offline page access
 - [ ] Accessibility, security and device compatibility testing
+
+## Suggested community trial
+
+1. Open the preview on a phone and a desktop browser.
+2. Explore the rehearsal filters, calendar export, music library and learning pages.
+3. Try the install prompt where the browser offers it. On iPhone or iPad, open the page in Safari and choose **Share → Add to Home Screen**.
+4. Use **Share feedback…** to send a note through the phone's sharing menu, or copy it into the WhatsApp group.
+5. Remember that a rehearsal or response added on one device will not appear on another.
+
+The current share controls open the device's own sharing sheet or copy a link. They do not submit information to a project server.
 
 ## Cultural stewardship
 
@@ -83,3 +93,4 @@ Suggestions from players, singers, teachers and community members are welcome. P
 ---
 
 Developed as a community-oriented initiative in Melbourne, Australia. The project is intended to support the ensemble and its musical heritage; official adoption and governance remain subject to community agreement.
+

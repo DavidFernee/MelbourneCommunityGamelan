@@ -1,0 +1,13 @@
+{
+  "name": "Melbourne Community Gamelan Preview",
+  "short_name": "Gamelan",
+  "description": "A community preview for rehearsal planning, music resources and gamelan learning.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3eddf",
+  "theme_color": "#17352d",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
